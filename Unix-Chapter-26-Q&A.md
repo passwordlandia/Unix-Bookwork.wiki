@@ -15,6 +15,7 @@ CI gives programmers the ability to make changes prior to having it run on an en
 CDev is when all the changes are made, it gives programmers a chance to test the changes in a non critical environment like our cisco virtual servers and such.
 
 * What does Automate end-to-end mean in this context?
+
 It means that from when the change or process is identified and set to begin, there is no human interaction taking place. From start to finish the change or process occurs automatically. The first end being start, the last end being finish.
 
 * What's the purpose of a dev, stage and prod server?
