@@ -9,7 +9,7 @@ In other words CDev exists after CI has been implemented, and CI is a group of p
 * What does continuous integration give programmers?  
 CI gives programmers the ability to make changes prior to having it run on an environment, usually this is virtual, and it allows other programmers to make changes too, it’s like the issue section or insights section of github. 
 
- What does continuous delivery allow programmers to do?
+* What does continuous delivery allow programmers to do?
 CDev is when all the changes are made, it gives programmers a chance to test the changes in a non critical environment like our cisco virtual servers and such.
 
 * What does Automate end-to-end mean in this context?
@@ -26,4 +26,5 @@ and Prod is used for implementing service for real users. The production environ
 In other words Dev servers are typically a CI in practice, Stage servers are typically CDev in practice, and Prod servers are typically CDep in practice.
 
 * What is environment parity?
+
 It's when a fluke occurs in the production/live rollout or CDep in practice step, when a process or change that passed the lower stages of CI and CDev, fails on the Cdep or production/live rollout step. According to the book, "this type of difference among environments can cause unanticipated problems. A load balancer misconfiguration that didn’t matter in dev or stage may reveal a defect, or a database query that runs quickly in dev and stage might turn out to be far slower when applied to production-scale data." Environment parities happen when unanticipated problems occur from a change or process that should have passed the final phase which is production/live rollout, or the change or process can't work in the environment for strange reasons that don't make sense. 
