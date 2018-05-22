@@ -6,10 +6,12 @@ Continuous delivery is Continuous delivery is the process of automatically deplo
 
 In other words CDev exists after CI has been implemented, and CI is a group of people making changes, I.E. software patches or an updated code line that makes it cleaner, and CDev is when the changes will be sent out on pretty much on a test basis because it rolls out in a non-productive environment. In other words when the updated code finally gets delivered to a system it is a not yet a live change, but is an active change, and it is made up of any CI changes. CDev tends to be more automated than CI.
 
-* What does continuous integration give programmers?  
+* What does continuous integration give programmers?
+
 CI gives programmers the ability to make changes prior to having it run on an environment, usually this is virtual, and it allows other programmers to make changes too, it’s like the issue section or insights section of github. 
 
 * What does continuous delivery allow programmers to do?
+
 CDev is when all the changes are made, it gives programmers a chance to test the changes in a non critical environment like our cisco virtual servers and such.
 
 * What does Automate end-to-end mean in this context?
