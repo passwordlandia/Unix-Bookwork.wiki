@@ -1,3 +1,4 @@
+```
 Read the above sections and pick two monitors to describe.  
 
 1: The first plugin I chose, check_ftp is, like the plugins for POP and IMAP, a symbolic link to the generic plugin check_tcp, so that it also has the same options. It is a monitor for internet services.
@@ -66,3 +67,4 @@ What have you learned from the study of these monitors that you can use to creat
 From the check_ftp I learned that ftp typically operates out of port 21. I also learned that if a reply of whatever I set, doesn't get returned I get a CRITICAL message. I would use this to find information on an ftp server whether what my response time is, etc. check_ftp is a fairly simple service to check which is cool. 
 
 I learned that for check_dns which will be used when we can't find a resolution for domain names that we need to get the IP address from. There is so much information out there, but when I have a website that has all the script information I want to use and the website is unavailable I can use check_dns to find it, so I can get the IP address that I need properly point my path if I get stuck. This is great for when creating code that needs information stored in a script on a website, like say an instance or a django web server, and all I have is the website name. I can now point to the right path with it. I also like that we can create our own service options to get the right hostnames, and checks in order to make sure it's functioning right. So if I want to monitor a web server I can use this to get all the parameters liek hostname, dns server name, authority queries, timeouts, ip addresses and more. It's pretty cool. 
+```
